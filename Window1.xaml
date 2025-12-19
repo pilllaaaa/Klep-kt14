@@ -1,0 +1,25 @@
+﻿<Window x:Class="WpfApp1.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Window1" Height="400" Width="300">
+    <Grid>
+        <TextBox x:Name="Calcubar" HorizontalAlignment="Left" Height="23" Margin="10,10,0,0" TextWrapping="Wrap" TextAlignment="Right" FontSize="15" Text="0" VerticalAlignment="Top" Width="272"/>
+        <Button Content="+" HorizontalAlignment="Left" Margin="10,70,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_plus"/>
+        <Button Content="-" HorizontalAlignment="Left" Margin="116,70,0,0" VerticalAlignment="Top" Width="59" Height="48" Click="Button_Click_minus"/>
+        <Button Content="=" HorizontalAlignment="Left" Margin="222,70,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_Result"/>
+        <Button Content="1" HorizontalAlignment="Left" Margin="10,140,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_1"/>
+        <Button Content="2" HorizontalAlignment="Left" Margin="116,140,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_2"/>
+        <Button Content="3" HorizontalAlignment="Left" Margin="222,140,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_3"/>
+        <Button Content="4" HorizontalAlignment="Left" Margin="10,210,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_4"/>
+        <Button Content="5" HorizontalAlignment="Left" Margin="116,210,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_5"/>
+        <Button Content="6" HorizontalAlignment="Left" Margin="222,210,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_6"/>
+        <Button Content="7" HorizontalAlignment="Left" Margin="10,280,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_7"/>
+        <Button Content="8" HorizontalAlignment="Left" Margin="116,280,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_8"/>
+        <Button Content="9" HorizontalAlignment="Left" Margin="222,280,0,0" VerticalAlignment="Top" Width="60" Height="48" Click="Button_Click_9"/>
+        <Button Content="0" HorizontalAlignment="Left" Margin="10,333,0,0" VerticalAlignment="Top" Width="272" Height="30" Click="Button_Click_0"/>
+    </Grid>
+</Window>
